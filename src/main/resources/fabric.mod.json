@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "patternmod",
+  "version": "1.0.0",
+  "name": "Tung",
+  "environment": "client",
+  "entrypoints": { "client": ["it.patternmod.PatternMod"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
